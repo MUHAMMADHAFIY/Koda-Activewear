@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="subHeader">
+        <div class="subBar">
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html" class="navhighlight">About Us</a></li>
+                    <li class="hasSubMenu">
+                        <a href="main-content.html">Explore</a>
+                        <ul class="subMenu">
+                            <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                            <li><a href="educational.html">Trail Learning</a></li>
+                            <li><a href="informational.html">Fabric &amp; Care</a></li>
+                            <li><a href="main-content.html#tools">Quick Tools</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="shopBtn loginLink">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE BANNER -->
+        <div class="aboutHeroBanner">
+            <h1>Protecting Oceans.<br>Powering Every Trail.</h1>
+        </div>
+
+        <!-- SECTION 1: OUR STORY (CENTERED UNDERLINED HEADING + QUOTE + 3 STAGGERED PILL IMAGES) -->
+        <section class="kodaStorySection">
+            <div class="kodaStoryInner">
+                <h2 class="kodaStoryHeading"><span>Our Story</span></h2>
+
+                <div class="kodaStoryLayout">
+                    <div class="kodaStoryText">
+                        <p>
+                            &ldquo;Born out of a passion for cleaner coastlines and dependable outdoor gear, Koda Activewear turns recovered ocean plastics and abandoned fishing nets into lightweight trail apparel. We believe in transparent production chains, empowering outdoor communities, and crafting durable, sustainable activewear that protects the places we explore.&rdquo;
+                        </p>
+                        <a href="main-content.html" class="storyActionBtn">Discover Our Gear</a>
+                    </div>
+
+                    <div class="kodaStaggeredGallery">
+                        <div class="staggerCard cardShort">
+                            <img src="images/Core-trail-set.jpg" alt="Koda Core Trail Set">
+                        </div>
+                        <div class="staggerCard cardTall">
+                            <img src="images/Men-Activewear.avif" alt="Koda Alpine Windbreaker">
+                        </div>
+                        <div class="staggerCard cardMid">
+                            <img src="images/Koda-family.webp" alt="Koda All-Ages Trail Gear">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT US — OUR IDENTITY, VISION AND VALUES (OVERLAPPING PILL + WHITE CARD) -->
+        <section id="vision-mission" class="kodaIdentitySection">
+            <div class="kodaIdentityInner">
+                <h2 class="kodaSectionTitle">Our Identity,<br>Vision and Values</h2>
+
+                <!-- Blue Values Pill overlapping the white Vision & Mission container -->
+                <div class="kodaValuesPill">
+                    <div class="kodaValueItem">
+                        <div class="kodaValueIcon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 16c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                                <path d="M2 11c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                                <path d="M12 3v4m-2-2h4"/>
+                            </svg>
+                        </div>
+                        <span>Ocean Recovery</span>
+                    </div>
+
+                    <div class="kodaValueItem">
+                        <div class="kodaValueIcon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="m9 12 2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <span>Trust &amp;<br>Transparency</span>
+                    </div>
+
+                    <div class="kodaValueItem">
+                        <div class="kodaValueIcon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+                            </svg>
+                        </div>
+                        <span>Sustainability</span>
+                    </div>
+
+                    <div class="kodaValueItem">
+                        <div class="kodaValueIcon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18h6M10 22h4"/>
+                                <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/>
+                            </svg>
+                        </div>
+                        <span>Innovation</span>
+                    </div>
+                </div>
+
+                <!-- White Vision & Mission Card with Vertical Divider -->
+                <div class="kodaVmWhiteCard">
+                    <div class="kodaVmCol">
+                        <h3>
+                            <span class="vmHeadingIcon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                            </span>
+                            Vision
+                        </h3>
+                        <p>
+                            To be Southeast Asia&rsquo;s leading sustainable outdoor activewear brand, fostering cleaner marine ecosystems and thriving trail communities.
+                        </p>
+                    </div>
+
+                    <div class="kodaVmDivider" aria-hidden="true"></div>
+
+                    <div class="kodaVmCol">
+                        <h3>
+                            <span class="vmHeadingIcon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="8"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+                                </svg>
+                            </span>
+                            Mission
+                        </h3>
+                        <p>
+                            To source, craft, and deliver high-performance trail apparel from recycled ocean textiles with integrity, innovation, and heart.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SECTION 3: MEET OUR TEAM (4 CIRCULAR PORTRAITS) -->
+                <div id="our-team" class="kodaTeamWrap">
+                    <span class="kodaMiniKicker">MEET OUR TEAM</span>
+                    <h2 class="kodaSectionTitle">Our Team</h2>
+
+                    <div class="kodaCircleTeamGrid">
+    <article class="kodaCircleMember">
+        <div class="memberRing">
+            <img src="images/maryam.jpeg" alt="Athirah">
+        </div>
+        <h4>ATHIRAH</h4>
+        <span class="memberTitle">Finance &amp; Admin</span>
+        <p>Driving financial clarity, smart growth, and strong operational foundations at Koda Activewear.</p>
+    </article>
+
+    <article class="kodaCircleMember">
+        <div class="memberRing">
+            <img src="images/aqlima.jpeg" alt="Aqlima">
+        </div>
+        <h4>Aqlima</h4>
+        <span class="memberTitle">Operations &amp; Logistics</span>
+        <p>Leading seamless production workflows and logistics to ensure sustainable trail gear moves efficiently from recovery to trail.</p>
+    </article>
+
+    <article class="kodaCircleMember">
+        <div class="memberRing">
+            <img src="images/hafiy.jpeg" alt="Hafiy">
+        </div>
+        <h4>HAFIY</h4>
+        <span class="memberTitle">Sourcing &amp; Material Relations</span>
+        <p>Building trusted coastal recovery partnerships and securing top-quality recycled yarn for our supply chain.</p>
+    </article>
+
+    <article class="kodaCircleMember">
+        <div class="memberRing">
+            <img src="images/athurah.jpeg" alt="Maryam">
+        </div>
+        <h4>MARYAM</h4>
+        <span class="memberTitle">Liaison &amp; Communications</span>
+        <p>Connecting Koda Activewear with outdoor clubs, partners, and communities through clear, reliable communication.</p>
+    </article>
+</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

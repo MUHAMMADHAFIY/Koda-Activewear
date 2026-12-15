@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore — Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="subHeader">
+        <div class="subBar">
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="hasSubMenu">
+                        <a href="main-content.html" class="navhighlight">Explore</a>
+                        <ul class="subMenu">
+                            <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                            <li><a href="educational.html">Trail Learning</a></li>
+                            <li><a href="informational.html">Fabric &amp; Care</a></li>
+                            <li><a href="main-content.html#tools">Quick Tools</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="shopBtn loginLink">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="pageSection">
+            <div class="pageIntro">
+                <h1>What are you <strong>looking for?</strong></h1>
+                <p>Pick one topic below, or jump straight to the <a href="#tools">quick tools</a>.</p>
+            </div>
+
+            <!-- 3 TOPICS -->
+            <div class="topicGrid">
+                <a href="business&amp;marketing.html" class="topicCard">
+                    <div class="topicImg">
+                        <img src="images/Core-wear.webp" alt="Koda shirts and trail gear">
+                    </div>
+                    <div class="topicBody">
+                        <span class="cardTag">Business &amp; Marketing</span>
+                        <h2>Trail Gear</h2>
+                        <p>Compare our three trail shirts.</p>
+                        <span class="cardLearnBtn">See The Shirts</span>
+                    </div>
+                </a>
+
+                <a href="educational.html" class="topicCard">
+                    <div class="topicImg">
+                        <img src="images/Koda-family.webp" alt="Family learning on the trail">
+                    </div>
+                    <div class="topicBody">
+                        <span class="cardTag">Educational</span>
+                        <h2>Trail Learning</h2>
+                        <p>Layering, recycled yarn and low-waste care.</p>
+                        <span class="cardLearnBtn">Read The Guides</span>
+                    </div>
+                </a>
+
+                <a href="informational.html" class="topicCard">
+                    <div class="topicImg">
+                        <img src="images/Plastic-into-fibre.webp" alt="Recycled bottle, yarn and fabric">
+                    </div>
+                    <div class="topicBody">
+                        <span class="cardTag">Informational</span>
+                        <h2>Fabric &amp; Care</h2>
+                        <p>Fabric blends, wash rules and sizing notes.</p>
+                        <span class="cardLearnBtn">Check The Specs</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- QUICK TOOLS (TABS) -->
+        <section id="tools" class="toolSection">
+            <div class="toolIntro">
+                <span class="cardTag portalTag">Quick Tools</span>
+                <h2>Gear &amp; Order Helper</h2>
+                <p>Check shirt fit or estimate group shirt counts.</p>
+                <div class="portalTabs">
+                    <button type="button" class="portalTabBtn activeTab" data-panel="fitPanel">Fit Guide</button>
+                    <button type="button" class="portalTabBtn" data-panel="orderPanel">Bulk Estimator</button>
+                    <button type="button" class="portalTabBtn" data-panel="resPanel">Resources</button>
+                </div>
+            </div>
+
+            <div class="toolPanels">
+                <div id="fitPanel" class="portalToolPanel">
+                    <label for="trailUseSelect">Select trail activity:</label>
+                    <select id="trailUseSelect">
+                        <option value="humid">Hot &amp; Humid Trail / Day Hike</option>
+                        <option value="windy">Cool Ridge / Early Morning Trek</option>
+                        <option value="pack">Multi-Day Pack / Layering</option>
+                    </select>
+                    <p id="fitGuideOutput"><strong>Suggested Pick:</strong> Summit Dry-Tech Tee (Standard Fit) for fast sweat evaporation.</p>
+                </div>
+
+                <div id="orderPanel" class="portalToolPanel hiddenPanel">
+                    <label for="shirtQtyInput">Number of shirts:</label>
+                    <input type="number" id="shirtQtyInput" min="1" max="1000" value="10">
+                    <button type="button" id="estimateBtn">Estimate</button>
+                    <p id="estimateOutput"><strong>10 shirts:</strong> Standard single/small-group order &mdash; check size chart before confirming.</p>
+                </div>
+
+                <div id="resPanel" class="portalToolPanel hiddenPanel">
+                    <ul>
+                        <li><strong>Sizing &amp; Fit Check:</strong> Compare chest and shoulder measurements before ordering.</li>
+                        <li><strong>Trail Packing List:</strong> Pair 2 breathable shirts with 1 quick-dry layer.</li>
+                        <li><strong>Custom / Group Enquiries:</strong> Reach out via the <a href="contact.html">Contact</a> page.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

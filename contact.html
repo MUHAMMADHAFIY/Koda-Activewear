@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="subHeader">
+        <div class="subBar">
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="hasSubMenu">
+                        <a href="main-content.html">Explore</a>
+                        <ul class="subMenu">
+                            <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                            <li><a href="educational.html">Trail Learning</a></li>
+                            <li><a href="informational.html">Fabric &amp; Care</a></li>
+                            <li><a href="main-content.html#tools">Quick Tools</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="navhighlight">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="shopBtn loginLink">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- CONTACT DETAILS & FORM -->
+        <section class="contactSection">
+            <div class="contactGrid">
+                <div class="contactInfo">
+                    <h3>Get In Touch</h3>
+                    <h1>Contact <strong>Koda Activewear</strong></h1>
+                    <p>Have questions about our outdoor shirts, sizing, or group orders? Send us a message anytime.</p>
+
+                    <div class="infoRow">
+                        <img class="icon" src="images/icon/location.png" alt="location icon">
+                        <div>
+                            <h4>Our Studio</h4>
+                            <p><a href="https://www.bing.com/maps/search?FORM=HDRSC6&q=Level+18%2C+Menara+Aurex%2C+Jalan+Teknologi+3%2F7%2C+Cyberjaya%2C+63000+Selangor%2C+Malaysia.+maps&cp=2.917763%7E101.662423&lvl=16&style=r" target="_blank">Level 18, Menara Aurex, Jalan Teknologi 3/7, Cyberjaya, 63000 Selangor, Malaysia</a></p>
+                        </div>
+                    </div>
+
+                    <div class="infoRow">
+                        <img class="icon" src="images/icon/email.png" alt="email icon">
+                        <div>
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:kodaactivewear@gmail.com">kodaactivewear@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="infoRow">
+                        <img class="icon" src="images/icon/phone.png" alt="phone icon">
+                        <div>
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+60124637482">+60 124637482</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contactCard">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+
+                        <button type="submit" class="sendBtn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- GUESTBOOK -->
+        <section class="pageSection">
+            <div class="pageIntro">
+                <span class="sectionTag">Guestbook</span>
+                <h2>Been on a trail lately? <strong>Tell us.</strong></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-lg-5">
+                    <form id="guestForm" class="guestCard">
+                        <label for="guestName">Your Name</label>
+                        <input type="text" id="guestName" maxlength="30" required>
+
+                        <label for="guestTrail">Favourite Trail</label>
+                        <input type="text" id="guestTrail" maxlength="40" placeholder="e.g. Bukit Tabur">
+
+                        <label for="guestMessage">Message</label>
+                        <textarea id="guestMessage" rows="3" maxlength="200" required></textarea>
+
+                        <button type="submit" class="sendBtn">Sign Guestbook</button>
+                    </form>
+                </div>
+                <div class="col-12 col-lg-7">
+                    <div id="guestList" class="guestList"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ ACCORDION -->
+        <section class="pageSection faqSection">
+            <div class="pageIntro">
+                <h2>Quick <strong>Answers</strong></h2>
+            </div>
+            <div class="faqList">
+                <div class="faqItem">
+                    <button type="button" class="faqBtn" aria-expanded="false">Which shirt should I choose?</button>
+                    <div class="faqAnswer">
+                        <p>Try the Fit Guide in <a href="main-content.html#tools">Quick Tools</a>. Pick your trail and it suggests a shirt for you.</p>
+                    </div>
+                </div>
+                <div class="faqItem">
+                    <button type="button" class="faqBtn" aria-expanded="false">Can my club or class order together?</button>
+                    <div class="faqAnswer">
+                        <p>Yes. For 20 shirts or more, send us a message so we can help with team sizing.</p>
+                    </div>
+                </div>
+                <div class="faqItem">
+                    <button type="button" class="faqBtn" aria-expanded="false">How do I wash my Koda shirt?</button>
+                    <div class="faqAnswer">
+                        <p>Cold water, gentle cycle, then dry it in the shade. Skip the hot dryer because heat damages the stretch fibres.</p>
+                    </div>
+                </div>
+                <div class="faqItem">
+                    <button type="button" class="faqBtn" aria-expanded="false">What is the fabric made from?</button>
+                    <div class="faqAnswer">
+                        <p>Recycled polyester with a little stretch elastane. Read more in <a href="informational.html">Fabric &amp; Care</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational — Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="subHeader">
+        <div class="subBar">
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="hasSubMenu">
+                        <a href="main-content.html" class="navhighlight">Explore</a>
+                        <ul class="subMenu">
+                            <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                            <li><a href="educational.html">Trail Learning</a></li>
+                            <li><a href="informational.html">Fabric &amp; Care</a></li>
+                            <li><a href="main-content.html#tools">Quick Tools</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="shopBtn loginLink">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- TOPIC LINKS (SAME ON EVERY MAIN CONTENT PAGE) -->
+        <div class="topicBar">
+            <a href="main-content.html" class="topicBack">&larr; All Topics</a>
+            <a href="business&amp;marketing.html" class="topicBtn">Trail Gear</a>
+            <a href="educational.html" class="topicBtn activeTopic">Trail Learning</a>
+            <a href="informational.html" class="topicBtn">Fabric &amp; Care</a>
+            <a href="main-content.html#tools" class="topicBtn">Quick Tools</a>
+        </div>
+
+        <section class="subPageSection">
+            <div class="subPageIntro">
+                <span class="sectionTag">Educational Hub</span>
+                <h1>Trail &amp; <strong>Sustainability Learning</strong></h1>
+                <p>Practical guides on choosing the right shirt layers, understanding recycled fibers, and reducing textile waste on and off the trail.</p>
+            </div>
+
+            <div class="subCardGrid">
+                <!-- Lesson 1: Layering Basics -->
+                <article class="subInfoCard">
+                    <div class="subCardImg faceImg">
+                        <img src="images/Thermal-fleece-gaiter.avif" alt="Hiker wearing warm layers">
+                    </div>
+                    <span class="cardTag">Guide 01</span>
+                    <h3>Layering Basics</h3>
+                    <p>Why moisture management beats heavy cotton on the trail.</p>
+                    <ul>
+                        <li><strong>Moisture Control:</strong> Sweat trapped in heavy cotton stays damp and chills you once you slow down.</li>
+                        <li><strong>Breathable Base:</strong> Quick-dry shirts move moisture away from the skin during active climbs.</li>
+                        <li><strong>Adaptable Layers:</strong> Pair a light shirt with a utility or sun layer for changing elevation and weather.</li>
+                    </ul>
+                </article>
+
+                <!-- Lesson 2: Recycled Fiber Lifecycle -->
+                <article class="subInfoCard">
+                    <div class="subCardImg lowImg">
+                        <img src="images/Plastic-into-fibre.webp" alt="Plastic bottle, recycled yarn and fabric">
+                    </div>
+                    <span class="cardTag">Guide 02</span>
+                    <h3>Recycled Fiber Lifecycle</h3>
+                    <p>How post-consumer PET bottles become activewear yarn.</p>
+                    <ul>
+                        <li><strong>Collection &amp; Sorting:</strong> Used PET bottles are collected, cleaned, and sorted into clear streams.</li>
+                        <li><strong>Chip &amp; Yarn Spinning:</strong> Clean flakes are melted into polymer chips and spun into textile filament yarn.</li>
+                        <li><strong>Trail Performance:</strong> Engineered yarn is woven into lightweight outdoor shirts built for active movement.</li>
+                    </ul>
+                </article>
+
+                <!-- Lesson 3: Low-Impact Care -->
+                <article class="subInfoCard">
+                    <div class="subCardImg">
+                        <img src="images/Core-trail-set.jpg" alt="Clean folded trail clothes">
+                    </div>
+                    <span class="cardTag">Guide 03</span>
+                    <h3>Low-Impact Care</h3>
+                    <p>Simple habits that prevent pilling and extend garment life.</p>
+                    <ul>
+                        <li><strong>Gentle Washing:</strong> Wash in cold water on a gentle cycle to protect seams and fabric structure.</li>
+                        <li><strong>Avoid Excess Heat:</strong> High dryer heat can stress stretch fibers and shorten garment lifespan.</li>
+                        <li><strong>Shade Drying:</strong> Air-dry out of harsh direct sun so shirts stay ready for more trips.</li>
+                    </ul>
+                </article>
+
+                <!-- Learning Summary & Next Steps -->
+                <article class="subInfoCard portalCard">
+                    <div class="subCardImg">
+                        <img src="images/Koda-family.webp" alt="Family hiking in Koda gear">
+                    </div>
+                    <span class="cardTag portalTag">Takeaway</span>
+                    <h3>Smarter Trail Habits</h3>
+                    <p>Small choices in how you pack and care for gear keep performance high and waste low.</p>
+                    <ul>
+                        <li><strong>Pack Intentionally:</strong> Choose versatile shirts that cover multiple trail conditions.</li>
+                        <li><strong>Care Consistently:</strong> Proper washing and drying help activewear last season after season.</li>
+                        <li><strong>Explore More:</strong> Check fabric standards or jump back to the main gear portal.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

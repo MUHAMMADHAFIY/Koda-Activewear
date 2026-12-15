@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="heroHeader">
+        <div class="topBar">
+            <div class="emptyBox">
+                <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+                <a href="login.html" class="loginText loginLink">Login</a>
+            </div>
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <div class="topAction">
+                <a href="business&amp;marketing.html" class="shopBtn ovalBtn">Shop Gear</a>
+            </div>
+        </div>
+
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html" class="navhighlight">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li class="hasSubMenu">
+                    <a href="main-content.html">Explore</a>
+                    <ul class="subMenu">
+                        <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                        <li><a href="educational.html">Trail Learning</a></li>
+                        <li><a href="informational.html">Fabric &amp; Care</a></li>
+                        <li><a href="main-content.html#tools">Quick Tools</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="mobileLogin"><a href="login.html" class="loginLink">Login</a></li>
+            </ul>
+            <div class="socialLinks">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg>
+                </a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2V2.5h-2.8C11.200 2.500 10 4.600 10 6.600v1.900H7.500V12H10v9.500h4V12h2.700l.5-3.500z"/></svg>
+                </a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M5 5h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zm5 3.800v6.400l5.500-3.200z"/></svg>
+                </a>
+            </div>
+        </nav>
+
+        <div class="heroBottom">
+            <h1>Sustainable Outdoor Shirts &amp; Trail Gear</h1>
+        </div>
+    </header>
+
+    <main>
+        <!-- PROMO VIDEO -->
+        <section class="promoSection">
+            <div class="promoText">
+                <span class="sectionTag">Watch Our Story</span>
+                <h2>From Ocean Waste to <strong>Your Next Trail</strong></h2>
+                <p>See how old nets and bottles become a Koda shirt, in 26 seconds.</p>
+                <a href="business&amp;marketing.html" class="solidBtn">See The Shirts</a>
+            </div>
+            <div class="promoVideoBox">
+                <video id="promoVideo" controls preload="metadata" playsinline poster="images/Koda-promo-poster.jpg">
+                    <source src="video/koda-promo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- ABOUT US OVERVIEW -->
+        <section id="about-us" class="aboutOverviewBox">
+        <div class="aboutOverviewTop">
+            <div class="aboutOverviewCopy">
+                <span class="sectionTag">About Us</span>
+                <h2>Turning Ocean Waste Into <strong>Trail-Ready Gear</strong></h2>
+                <blockquote class="aboutQuote">
+                    &ldquo;Born from a commitment to cleaner coastlines and dependable outdoor apparel, Koda Activewear transforms recovered coastal plastics and abandoned fishing nets into lightweight gear built for the trail. We believe high performance and environmental care belong together, empowering hikers, trekkers, and everyday explorers without costing the earth.&rdquo;
+                </blockquote>
+                <div class="aboutCtaRow">
+                    <a href="about-us.html" class="solidBtn">Explore Full Company Profile</a>
+                </div>
+            </div>
+
+            <aside class="aboutPreviewCard">
+                <span class="cardTag">Company Snapshot</span>
+                <h3>Why Koda Activewear?</h3>
+                <p>Practical outdoor shirts and trail gear designed around circular materials, lower impact, and everyday comfort.</p>
+                <ul class="aboutPreviewList">
+                    <li><strong>50,000+</strong> plastic bottles diverted from coastal waterways</li>
+                    <li><strong>100%</strong> recycled ocean textiles across core collections</li>
+                    <li><strong>85%</strong> freshwater saved through closed-loop dyeing</li>
+                </ul>
+            </aside>
+        </div>
+
+        <div class="aboutPillarsGrid">
+            <article class="aboutPillarItem">
+                <h4>Our Story</h4>
+                <p>Started with a mission to give recovered marine and coastal waste a second life as reliable trail wear.</p>
+            </article>
+            <article class="aboutPillarItem">
+                <h4>Our Identity</h4>
+                <p>Rooted in ocean recovery, durability, sustainability, and clear material transparency.</p>
+            </article>
+            <article class="aboutPillarItem">
+                <h4>Vision &amp; Mission</h4>
+                <p>Leading sustainable outdoor activewear while protecting marine and trail spaces for future trips.</p>
+            </article>
+            <article class="aboutPillarItem">
+                <h4>Our Team</h4>
+                <p>A student-led corporate team uniting product design, sustainability, and trail storytelling.</p>
+            </article>
+        </div>
+        </section>
+
+        <!-- LINKS TO OTHER PAGES -->
+        <section class="pageSection">
+            <div class="pageIntro">
+                <h2>Where do you want <strong>to go next?</strong></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <a href="main-content.html" class="exploreCard">
+                        <img src="images/Core-wear.webp" alt="Koda shirts and trail gear">
+                        <span class="exploreText"><strong>Explore</strong>Shirts, guides and tools</span>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="gallery.html" class="exploreCard">
+                        <img src="images/Koda-couple.webp" alt="Koda couple at a beach cleanup">
+                        <span class="exploreText"><strong>Gallery</strong>Photos, stories and wiki</span>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="contact.html" class="exploreCard">
+                        <img src="images/Koda-family.webp" alt="Family hiking in Koda gear">
+                        <span class="exploreText"><strong>Contact</strong>Ask us or sign the guestbook</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

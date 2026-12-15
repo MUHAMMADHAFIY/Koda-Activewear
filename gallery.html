@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Koda Activewear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo/kodaLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="subHeader">
+        <div class="subBar">
+            <a href="index.html" class="logoLink">
+                <img class="logo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            </a>
+            <button type="button" class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="hasSubMenu">
+                        <a href="main-content.html">Explore</a>
+                        <ul class="subMenu">
+                            <li><a href="business&amp;marketing.html">Trail Gear</a></li>
+                            <li><a href="educational.html">Trail Learning</a></li>
+                            <li><a href="informational.html">Fabric &amp; Care</a></li>
+                            <li><a href="main-content.html#tools">Quick Tools</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html" class="navhighlight">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="shopBtn loginLink">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="gallerySection">
+            <div class="galleryIntro">
+                <h1>Visual Stories, Media &amp; <strong>Ocean Impact</strong></h1>
+                <p>Explore our recycled activewear lookbook, interactive material transformation, technical fabric guides, and latest corporate field updates.</p>
+
+                <!-- Corporate Impact Summary Strip -->
+                <div class="impactStrip">
+                    <div class="stripItem">
+                        <h3>50,000+</h3>
+                        <p>Plastic Bottles Diverted</p>
+                    </div>
+                    <div class="stripItem">
+                        <h3>100%</h3>
+                        <p>Recycled Ocean Textiles</p>
+                    </div>
+                    <div class="stripItem">
+                        <h3>85%</h3>
+                        <p>Water Saved in Dyeing</p>
+                    </div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="galleryFilters">
+                    <button type="button" class="filterBtn active" onclick="filterGallery('all', this)">All Content</button>
+                    <button type="button" class="filterBtn" onclick="filterGallery('informational', this)">Informational</button>
+                    <button type="button" class="filterBtn" onclick="filterGallery('entertainment', this)">Entertainment</button>
+                    <button type="button" class="filterBtn" onclick="filterGallery('wiki', this)">Wiki</button>
+                    <button type="button" class="filterBtn" onclick="filterGallery('blog', this)">Blog</button>
+                </div>
+            </div>
+
+            <!-- 1. INFORMATIONAL: Visual Stories & Product Lookbook -->
+            <div class="galleryBlock" data-category="informational">
+                <div class="blockHeader">
+                    <span class="sectionTag">Informational</span>
+                    <h3>Visual Stories &amp; Product Lookbook</h3>
+                </div>
+
+                <div class="galleryGrid">
+                    <div class="galleryCard">
+                        <div class="cardImgBox">
+                            <img src="images/Core-trail-set.jpg" alt="Core Activewear Set">
+                        </div>
+                        <div class="cardBody">
+                            <h4>Core Trail Set &bull; $85</h4>
+                            <p>Spun from 14 recovered coastal plastic bottles into breathable trail gear.</p>
+                            <button type="button" class="pillBtn" onclick="openModal('Core Trail Set ($85)', 'images/Core-trail-set.jpg', 'Informational Story', 'Each Core Trail Set diverts 14 single-use PET plastic bottles from coastal waterways. The bottles are sterilized, shredded into flakes, melted into yarn, and woven with 4-way stretch technology for peak breathability.')">View Story</button>
+                        </div>
+                    </div>
+
+                    <div class="galleryCard">
+                        <div class="cardImgBox">
+                            <img src="images/Men-Activewear.avif" alt="Men's Alpine Collection">
+                        </div>
+                        <div class="cardBody">
+                            <h4>Alpine Windbreaker &bull; $110</h4>
+                            <p>Weather-resistant shell crafted from 100% post-consumer recycled textiles.</p>
+                            <button type="button" class="pillBtn" onclick="openModal('Alpine Windbreaker ($110)', 'images/Men-Activewear.avif', 'Informational Story', 'Built using regenerated ghost fishing nets recovered from marine reefs. Coated with a PFC-free water repellent finish to keep you dry in unpredictable alpine weather without harming marine life.')">View Story</button>
+                        </div>
+                    </div>
+
+                    <div class="galleryCard">
+                        <div class="cardImgBox">
+                            <img src="images/Koda-family.webp" alt="All-Ages Adventure Gear">
+                        </div>
+                        <div class="cardBody">
+                            <h4>All-Ages Fleece Series &bull; $28–$95</h4>
+                            <p>Insulating cold-weather essentials built for family outdoor adventures.</p>
+                            <button type="button" class="pillBtn" onclick="openModal('All-Ages Fleece Series ($28–$95)', 'images/Koda-family.webp', 'Informational Story', 'Designed for every generation of explorers. Our brushed micro-fleece traps body heat while staying lightweight, made entirely from recycled post-industrial textile offcuts.')">View Story</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. ENTERTAINMENT: Interactive Transformation Showcase -->
+            <div class="galleryBlock" data-category="entertainment">
+                <div class="blockHeader">
+                    <span class="sectionTag">Entertainment</span>
+                    <h3>Interactive Ocean-to-Trail Experience</h3>
+                </div>
+
+                <div class="featureBanner">
+                    <div class="featureMedia">
+                        <img id="transformImg" src="images/Ocean-bound-plastic-series.png" alt="Ocean Plastic Transformation">
+                        <div class="toggleBar">
+                            <button type="button" class="toggleBtn active" onclick="switchView('images/Ocean-bound-plastic-series.png', this)">1. Recovered Ocean Waste</button>
+                            <button type="button" class="toggleBtn" onclick="switchView('images/Koda-beginner-pack.webp', this)">2. Finished Koda Gear</button>
+                        </div>
+                    </div>
+
+                    <div class="featureContent">
+                        <span class="sectionTag">Interactive Showcase</span>
+                        <h3>From Ocean Waste to Peak Performance</h3>
+                        <p>Toggle the preview to see how Koda transforms discarded fishing nets and coastal plastic bottles into high-stretch athletic fabrics.</p>
+
+                        <!-- Interactive Impact Calculator -->
+                        <div class="impactBox">
+                            <label for="gearSlider"><strong>See Your Impact:</strong> Buying <span id="gearCount">1</span> Koda item(s) saves:</label>
+                            <input type="range" id="gearSlider" min="1" max="10" value="1" oninput="updateImpact(this.value)">
+                            <div class="impactStats">
+                                <div class="statItem">
+                                    <img class="statIcon" src="images/icon/bottle.png" alt="bottle icon">
+                                    <span><strong id="bottleCount">14</strong> Plastic Bottles</span>
+                                </div>
+                                <div class="statItem">
+                                    <img class="statIcon" src="images/icon/net.png" alt="net icon">
+                                    <span><strong id="netCount">180g</strong> Ocean Fishing Nets</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="solidBtn" onclick="openModal('Ocean-to-Trail Transformation', 'images/Ocean-bound-plastic-series.png', 'Featured Showcase', 'Our 4-step circular process cleans, shreds, melts, and spins coastal HDPE and PET waste into Koda Activewear signature breathable textiles with zero virgin polyester.')">Explore The Process</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. WIKI: Sustainable Material Reference Guide -->
+            <div class="galleryBlock" data-category="wiki">
+                <div class="blockHeader">
+                    <span class="sectionTag">Wiki</span>
+                    <h3>Sustainable Material Reference Guide</h3>
+                </div>
+
+                <div class="wikiGrid">
+                    <div class="wikiCard">
+                        <span class="wikiNumber">01</span>
+                        <h4>Marine rPET Yarn</h4>
+                        <p>How single-use ocean-bound polyethylene terephthalate bottles are sanitized, flaked, and spun into fibers.</p>
+                        <button type="button" class="wikiBtn" onclick="openModal('Wiki: Marine rPET Yarn', 'images/Plastic-into-fibre.webp', 'Wiki Reference', 'Marine rPET (Recycled Polyethylene Terephthalate) reduces carbon emissions by 59% compared to virgin polyester. Raw bottles are sorted by color, hot-washed, melted at 260°C, and extruded into ultra-fine athletic filaments.')">Read Technical Spec</button>
+                    </div>
+
+                    <div class="wikiCard">
+                        <span class="wikiNumber">02</span>
+                        <h4>Ghost Net Nylon</h4>
+                        <p>How abandoned commercial fishing nets are regenerated into abrasion-resistant nylon for windbreakers.</p>
+                        <button type="button" class="wikiBtn" onclick="openModal('Wiki: Ghost Net Nylon (ECONYL)', 'images/Fishing-net.jpg', 'Wiki Reference', 'Abandoned fishing nets account for nearly 10% of ocean plastic pollution. Through depolymerization, recovered nylon-6 nets are returned to their pure monomer state and re-spun into durable, rip-stop outerwear fabric.')">Read Technical Spec</button>
+                    </div>
+
+                    <div class="wikiCard">
+                        <span class="wikiNumber">03</span>
+                        <h4>Closed-Loop Dyeing</h4>
+                        <p>Breakdown of our waterless pigment process that reduces freshwater consumption by 85% per garment.</p>
+                        <button type="button" class="wikiBtn" onclick="openModal('Wiki: Closed-Loop Solution Dyeing', 'images/Ocean-pollution-plastics.jpg', 'Wiki Reference', 'Traditional textile dyeing wastes millions of liters of freshwater. Koda injects non-toxic mineral pigments directly into the melted polymer pellets before yarn extrusion, locking in UV-resistant color with near-zero water runoff.')">Read Technical Spec</button>
+                    </div>
+
+                    <div class="wikiCard">
+                        <span class="wikiNumber">04</span>
+                        <h4>Garment Care &amp; Microfibers</h4>
+                        <p>Step-by-step washing guidelines and microfiber-catching bag recommendations to extend garment lifespan.</p>
+                        <button type="button" class="wikiBtn" onclick="openModal('Wiki: Garment Care Guide', 'images/Core-wear.webp', 'Wiki Reference', '1. Wash in cold water (30°C) on a gentle cycle.\n2. Use a microfiber-filtering laundry bag.\n3. Air dry in shade to preserve fabric elasticity and save energy.')">Read Technical Spec</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. BLOG: Articles & Field Updates -->
+            <div class="galleryBlock" data-category="blog">
+                <div class="blockHeader">
+                    <span class="sectionTag">Blog</span>
+                    <h3>Latest Field Notes &amp; Updates</h3>
+                </div>
+
+                <div class="blogGrid">
+                    <article class="blogCard">
+                        <div class="blogImg">
+                            <img src="images/Recycled-trail-bundle.webp" alt="Recycled Trail Bundle">
+                        </div>
+                        <div class="blogBody">
+                            <span class="blogDate">December 2026 &bull; Product Update</span>
+                            <h4>Introducing the 2026 Recycled Trail Bundle</h4>
+                            <p>Our newest quarter-zip fleece and lightweight running shorts combine thermal insulation with ultra-light recycled weaves.</p>
+                            <button type="button" class="pillBtn" onclick="openModal('Introducing the 2026 Recycled Trail Bundle', 'images/Recycled-trail-bundle.webp', 'Blog • December 2026', 'Designed for high-output trail runners and weekend hikers alike, the 2026 Trail Bundle pairs our signature olive quarter-zip fleece with quick-dry recycled shorts. Every bundle includes a serialized tag showing the exact coastal cleanup batch your fabric originated from.')">Read Article</button>
+                        </div>
+                    </article>
+
+                    <article class="blogCard">
+                        <div class="blogImg">
+                            <img src="images/Thermal-fleece-gaiter.avif" alt="Thermal Fleece Gaiter">
+                        </div>
+                        <div class="blogBody">
+                            <span class="blogDate">November 2026 &bull; Impact Report</span>
+                            <h4>50,000 Plastic Bottles Diverted This Quarter</h4>
+                            <p>See how community coastal cleanups and recycled fleece production helped keep marine ecosystems cleaner this season.</p>
+                            <button type="button" class="pillBtn" onclick="openModal('50,000 Plastic Bottles Diverted This Quarter', 'images/Thermal-fleece-gaiter.avif', 'Blog • November 2026', 'Thanks to our community partners and outdoor athletes, Koda Activewear surpassed 50,000 recovered bottles this quarter—turning coastal waste into warm mustard-gold fleece gaiters, beanies, and pullovers for winter trails.')">Read Article</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Modal Popup -->
+        <div id="kodaModal" class="kodaModal">
+            <div class="modalBox">
+                <button type="button" class="closeBtn" onclick="closeModal()" aria-label="Close">&times;</button>
+                <img id="modalImg" src="images/Core-wear.webp" alt="Preview">
+                <div class="modalText">
+                    <span id="modalTag" class="sectionTag">Tag</span>
+                    <h3 id="modalTitle">Title</h3>
+                    <p id="modalDesc">Description</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footerBottom">
+            <img class="footerLogo" src="images/logo/kodaLogo.png" alt="Koda Activewear Logo">
+            <ul class="footerLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="main-content.html">Explore</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Koda Activewear. Corporate Website Group Assignment.</p>
+        </div>
+    </footer>
+
+    <!-- BACKGROUND MUSIC & SOUND CONTROL -->
+    <audio id="bgMusic" src="audio/koda-background.mp3" loop preload="none"></audio>
+    <div class="soundControl">
+        <button type="button" id="soundBtn" class="soundBtn" aria-pressed="false">
+            <span class="soundBars"><i></i><i></i><i></i></span>
+            <span id="soundText">Sound Off</span>
+        </button>
+        <input type="range" id="volumeSlider" min="0" max="100" value="30" aria-label="Music volume">
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
