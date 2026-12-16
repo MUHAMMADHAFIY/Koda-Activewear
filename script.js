@@ -8,7 +8,7 @@ if (menuBtn && mainNav) {
     });
 }
 
-// ---------- BACKGROUND MUSIC ----------
+//  BACKGROUND MUSIC 
 var bgMusic = document.getElementById("bgMusic");
 var soundBtn = document.getElementById("soundBtn");
 var soundText = document.getElementById("soundText");
@@ -99,7 +99,7 @@ if (promoVideo && bgMusic) {
     });
 }
 
-// ---------- MODAL NOTIFICATION ----------
+//  MODAL NOTIFICATION 
 function showNotice(title, text) {
     var notice = document.createElement("div");
     notice.className = "kodaModal";
@@ -116,7 +116,7 @@ function showNotice(title, text) {
     notice.querySelector("button").focus();
 }
 
-// ---------- CONTACT FORM ----------
+//  CONTACT FORM 
 var contactForm = document.getElementById("contactForm");
 if (contactForm) {
     contactForm.addEventListener("submit", function (event) {
@@ -127,7 +127,7 @@ if (contactForm) {
     });
 }
 
-// ---------- GUESTBOOK (saved in this browser) ----------
+//  GUESTBOOK 
 var guestForm = document.getElementById("guestForm");
 var guestList = document.getElementById("guestList");
 
@@ -181,7 +181,7 @@ if (guestForm && guestList) {
     });
 }
 
-// ---------- LOGIN (demo only, no database) ----------
+//  LOGIN  
 var kodaUser = sessionStorage.getItem("kodaUser");
 var loginForm = document.getElementById("loginForm");
 var loginLinks = document.querySelectorAll(".loginLink");
@@ -218,7 +218,7 @@ if (loginForm) {
     });
 }
 
-// ---------- GALLERY ----------
+// GALLERY 
 function filterGallery(category, btn) {
     var buttons = document.querySelectorAll(".filterBtn");
     for (var i = 0; i < buttons.length; i++) {
@@ -277,7 +277,7 @@ if (kodaModal) {
     });
 }
 
-// ---------- QUICK TOOLS: TABS, FIT GUIDE & BULK ESTIMATOR ----------
+//  QUICK TOOLS: TABS, FIT GUIDE & BULK ESTIMATOR
 var tabButtons = document.querySelectorAll(".portalTabBtn");
 var panels = document.querySelectorAll(".portalToolPanel");
 
@@ -334,7 +334,7 @@ if (estimateBtn && qtyInput && estimateOutput) {
     });
 }
 
-// ---------- JQUERY: FAQ ACCORDION ----------
+// JQUERY: FAQ ACCORDION 
 if (window.jQuery) {
     $(".faqAnswer").hide();
 
